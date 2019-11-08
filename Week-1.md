@@ -59,7 +59,7 @@ Nieuw feitje van de dag; 21 uur geslapen hebben over een tijdspanne van 38 uur i
 
 ## Vrijdag 8 november
 _checkups_ 
-
+Wiki verder ingevuld en aan de data cleaning assignment begonnen.
 
 ## Zaterdag 9 november
 
@@ -70,5 +70,5 @@ _checkups_
 
 
 ## Bronnen
-D3. (2012, 25 april). Gallery. Geraadpleegd op 4 november 2019, van https://github.com/d3/d3/wiki/Gallery
+D3. (2012, 25 april). Gallery. Geraadpleegd op 4 november 2019, van https://github.com/d3/d3/wiki/Gallery 
 Bostock, M. (2017). Circle Packing [Foto]. Geraadpleegd van https://observablehq.com/@d3/circle-packing
