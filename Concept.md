@@ -16,7 +16,6 @@ De tabjes zijn alleen te zien in markdown, maar voor het leesgemak heb ik screen
 ![screenshot2](https://github.com/deannabosschert/functional-programming/blob/master/img/sc_2.png)
 ![screenshot3](https://github.com/deannabosschert/functional-programming/blob/master/img/sc_3.png)
 ![screenshot4](https://github.com/deannabosschert/functional-programming/blob/master/img/sc_4.png)
-![screenshot5](https://github.com/deannabosschert/functional-programming/blob/master/img/sc_5.png)
 ![screenshot6](https://github.com/deannabosschert/functional-programming/blob/master/img/sc_6.png)
 ![screenshot7](https://github.com/deannabosschert/functional-programming/blob/master/img/sc_7.png)
 
