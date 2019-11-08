@@ -1,20 +1,19 @@
 # Week 2
 ## Maandag 11 november
-- Presentatie data week
-- Intro D3.js
+_presentatie data week, intro D3.js_
 
 
 ## Dinsdag 12 november
-- Peer reviews, d3 tips&tricks
+_peer reviews, d3 tips&tricks_
 
 
 ## Woensdag 13 november
-- Tech support
+_tech support_
 
 
 ## Donderdag 14 november
-- Client evaluation
+_client evaluation_
 
 
 ## Vrijdag 15 november
-- Summative evaluation
+_summative evaluation_
