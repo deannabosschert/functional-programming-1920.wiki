@@ -14,6 +14,7 @@ Bij het bedenken van het concept moesten de volgende dingen in acht worden genom
 * Bezoeker moet qua interactiviteit nou ook weer niet té veel hoeven/kunnen verschuiven
 
 ### Start
+_data manipulation basics, concepting_
 Ik was bij aankomst in ieder geval al blij verrast door de goed werkende WiFi; geen 10gb aan mobiele data meer hoeven gebruiken, hoera! Ik ben begonnen met inspiratie opdoen door naar de [D3.js gallery](https://github.com/d3/d3/wiki/Gallery) te scrollen en voorbeelden te bekijken om zo een idee te krijgen wat allemaal mogelijk is qua visualisaties met D3. 
 
 Hierna nam ik eens een kijkje in de NMVW-database om te kijken naar onderwerpen om mijn visualisatie over te doen. De onderwerpen 'Strijd en Oorlog' en 'Wapens en Munitie' trokken al gelijk mijn aandacht. Ik klapte alle subcategories uit en noteerde deze allemaal in mijn notities. Ik raad eenieder overigens wel af om hetzelfde bij veel subcategories te doen; bij het kopiëren kwamen de tabjes namelijk niet mee en het was best onnodig stom werk om dit met de hand nogmaals te doen. Voordeel hiervan was wel dat ik meer bekend raakte met de content en er zo een beter beeld bij kon scheppen.
@@ -30,6 +31,7 @@ Zoals je ziet is dit niet bepaald helder en kwam het ook niet overeen met wat ik
 - Iets over Laurens' les over data cleaning
 
 ## Dinsdag 5 november
+_collecting and cleaning data_
 Vandaag konden wij feedback krijgen van de opdrachtgever.
 Ik heb feedback gevraagd aan zowel Cindy als Rik; beide keurden het idee wel goed, hierbij kreeg ik nog de feedback om de grootte van de losse subcategories af te laten hangen van het aantal collectie-items erin.
 
@@ -38,6 +40,7 @@ Ik heb feedback gevraagd aan zowel Cindy als Rik; beide keurden het idee wel goe
 Helaas moest ik tijdens deze laatste presentatie door Laurens, al vertrekken ivm dat ik voor neurologisch onderzoek 's avonds+'s nachts in het ziekenhuis moest zijn.
 
 ## Woensdag 6 november
+_tech support_
 Deze dag ben ik helaas ook afwezig geweest ivm verder onderzoek waarvoor ik de gehele dag nog in het ziekenhuis moest blijven. Ik ben er nu wel achter dat ik óók met m'n hele hoofd, gezicht, torso en benen vol sensoren, nog steeds prima kan slapen. Feitje van de dag; ik kan écht overal in slaap vallen. Try me.
 
 Ik heb nog een paar keer geprobeerd een tutorial te kijken over ofwel SPARQL, ofwel D3.js maar saaie tutorials zijn voor mij net lullaby's dus ik ben bij de '10-minute introduction to SPARQL' tot nu toe nog nooit langs de 7.5 minuut gekomen (heb 't zeker 10 keer geprobeerd) en de filmpjes over D3 bewaar ik inmiddels ook maar even tot een moment waarop ik geen energie om te denken/typen heb. 
@@ -50,6 +53,7 @@ Ik ben wat betreft studie vooral bezig geweest met het opzetten van deze Wiki (l
 Nieuw feitje van de dag; 21 uur geslapen hebben over een tijdspanne van 38 uur is niet erg handig of fijn als je een deadline hebt.
 
 ## Vrijdag 8 november
+_checkups_
 
 ## Zaterdag 9 november
 
