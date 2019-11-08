@@ -35,6 +35,7 @@ _collecting and cleaning data_
 
 Vandaag konden wij feedback krijgen van de opdrachtgever.
 Ik heb feedback gevraagd aan zowel Cindy als Rik; beide keurden het idee wel goed, hierbij kreeg ik nog de feedback om de grootte van de losse subcategories af te laten hangen van het aantal collectie-items erin.
+Rik vroeg zich af of deze dataviz ook makkelijk omgezet zou kunnen worden naar een andere collectiesoort; dit zou waardevol zijn.
 
 Na de feedback van Cindy vond ik een datavisualisatievoorbeeld die het meeste overeenkwam met hoe ik dit project voor mij zag; met dit voorbeeld heb ik dan ook nog even extra feedback van Rik op mijn concept kunnen vragen:
 ![circle packing datavizualisation example](https://github.com/deannabosschert/functional-programming/blob/master/img/example_circle_packing.png)
