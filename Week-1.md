@@ -24,9 +24,8 @@ Ik had inmiddels al wat vage ideeën over wat voor visualisatie hierover wilde m
 
 Ik kan nu gelukkig zeggen dat één van de visualisaties die ik probeerde te tekenen, 'Circle Packing' heet. Onderstaande zijn mijn schetsen (of zoals ik ze noem: 'pogingen tot uiten':
 [schetsen]
-Zoals je ziet is dit niet bepaald helder en kwam het ook niet overeen met wat ik in gedachte had. _Thank god for the internet though_, want ik kwam even later op een voorbeeld van ik al die tijd voor me zag:
+Zoals je ziet is dit niet bepaald helder en kwam het ook niet overeen met wat ik in gedachte had. _Thank god for the internet though_, want ik kwam dinsdag op een voorbeeld van ik al die tijd voor me zag.
 
-- Iets over hoe ik tot concept kwam
 - Iets met schetsen
 - Iets met concrete inspiratie --> bronnen
 - Iets over Laurens' les over data cleaning
@@ -36,6 +35,9 @@ _collecting and cleaning data_
 
 Vandaag konden wij feedback krijgen van de opdrachtgever.
 Ik heb feedback gevraagd aan zowel Cindy als Rik; beide keurden het idee wel goed, hierbij kreeg ik nog de feedback om de grootte van de losse subcategories af te laten hangen van het aantal collectie-items erin.
+
+Na de feedback van Cindy vond ik een datavisualisatievoorbeeld die het meeste overeenkwam met hoe ik dit project voor mij zag; met dit voorbeeld heb ik dan ook nog even extra feedback van Rik op mijn concept kunnen vragen:
+![circle packing datavizualisation example](https://github.com/deannabosschert/functional-programming/blob/master/img/example_circle_packing.png)
 
 - Iets over Danny's wikipedia-lezen
 
@@ -69,3 +71,4 @@ _checkups_
 
 ## Bronnen
 D3. (2012, 25 april). Gallery. Geraadpleegd op 4 november 2019, van https://github.com/d3/d3/wiki/Gallery
+Bostock, M. (2017). Circle Packing [Foto]. Geraadpleegd van https://observablehq.com/@d3/circle-packing
