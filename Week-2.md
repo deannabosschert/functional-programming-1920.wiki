@@ -19,11 +19,19 @@ Hierna heb ik aan mijn wiki gewerkt; custom sidebar aangemaakt, nieuwe indeling 
 To do voor 's avonds:
 - [ ] D3 tutorial kijken en/of meetypen 
 - [ ] Codepen-d3project editen 
+- [ ] Cirkelgrootte op basis van data maken 
 - [ ] Basis maken om vanuit te werken 
 
 ## Dinsdag 12 november
 _peer reviews, d3 tips&tricks_
 
+To do:
+- [ ] Uitzoeken hoe je hierarchie zoals in circle packing, kan doorvoeren in d3 
+- [ ] Max een half uurtje besteden aan welke data exact nodig is vanuit de dataset 
+- [ ] Max half uurtje besteden aan welke soort queries hiervoor nodig zijn via SPARQL  
+- [ ] Wiki d3 bijhouden/updaten 
+- [ ] Wiki SPARQL bijhouden/updaten 
+- [ ] Wiki logboek bijhouden/updaten 
 
 ## Woensdag 13 november
 _tech support_
