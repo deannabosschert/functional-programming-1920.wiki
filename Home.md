@@ -10,8 +10,8 @@ Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
 * [Week 2 -procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Week-2)
 
 ## Documentatie
-* SPARQL
-* D3.js
+* [SPARQL](https://github.com/deannabosschert/functional-programming/wiki/SPARQL)
+* [D3.js](https://github.com/deannabosschert/functional-programming/wiki/D3.js)
 * [Functional Programming <-> Object Oriented Programming](https://github.com/deannabosschert/functional-programming/wiki/Functional-Programming-----Object-Oriented-Programming)
 #### Gastcollege
 Tijdens de eerste dag van de tweede projectweek kregen wij een gastcollege van Cleverfranke en Bert Spaan waarin zij vertelden over hun datavisualisatieprojecten en ons ook door hun werkwijze/proces heen liepen. 
