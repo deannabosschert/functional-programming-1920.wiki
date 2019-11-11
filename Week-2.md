@@ -1,7 +1,18 @@
 # Week 2
-## Maandag 11 november
+## Maandag 11 november 
 _presentatie data week, intro D3.js_
 
+We begonnen de dag om 10:20 met een gastcollege van Cleverfranke en Bert Spaan.
+De notities die ik heb gemaakt bij dit college zijn te vinden op [deze pagina](https://github.com/deannabosschert/functional-programming/wiki/Cleverfranke---Bert-Spaan-gastcollege).
+Ik vond het vooral tof om eens te zien wat voor stappen een bedrijf als Cleverfranke nu ondergaat tot zij op een eindproduct uitkomen, en wat voor soorten visualisaties er allemaal mogelijk zijn in opdracht van een externe partij.
+
+Wat ik aan Bert's presentatie het interessantst vond is hoe je met data ook echt playful dingen kunt maken (games e.d.). Wetende dat er vanuit de Gemeente Amsterdam zulke bruikbare datasets beschikbaar zijn om zelf dingen mee te maken is een 'good to know' voor eventuele volgende projecten. De introductie van Glitch en Observable waardeer ik ook.
+
+Aansluitend kregen we een klassikaal college van Laurens over d3.js en vooral het deelonderwerp SVG. Ik heb al eens eerder wat geprobeerd met SVG tijdens de minor en vond het dan ook wel leuk om daar nu wat meer over te horen te krijgen. We kregen hierbij ook de miniopdracht om zelf een svg te schrijven; ik heb snel het hoofd van Baymax geprobeerd te maken;
+
+![screenshot of svg exercise; headshot of baymax](https://github.com/deannabosschert/functional-programming/blob/master/img/screenshot_baymax_svg.png)
+
+Deze oefening is te vinden in [deze](https://github.com/deannabosschert/functional-programming/tree/master/svg_exercise) map
 
 ## Dinsdag 12 november
 _peer reviews, d3 tips&tricks_
