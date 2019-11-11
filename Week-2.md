@@ -14,7 +14,12 @@ Aansluitend kregen we een klassikaal college van Laurens over d3.js en vooral he
 
 Deze oefening is te vinden in [deze](https://github.com/deannabosschert/functional-programming/tree/master/svg_exercise) map
 
-Hierna heb ik aan mijn wiki gewerkt; custom sidebar aangemaakt, nieuwe indeling gemaakt, nieuwe pagina's aangemaakt, losse dingen verbeterd en/of aangevuld en m'n procesverslag geüpdatet.
+Hierna heb ik aan mijn wiki gewerkt; custom sidebar aangemaakt, nieuwe indeling gemaakt, nieuwe pagina's aangemaakt voor de deelonderwerpen en deze zo veel mogelijk ingevuld, losse dingen verbeterd en/of aangevuld en m'n algehele procesverslag geüpdatet.
+
+To do voor 's avonds:
+[ ] D3 tutorial kijken en/of meetypen 
+[ ] Codepen-d3project editen
+[ ] Basis maken om vanuit te werken
 
 ## Dinsdag 12 november
 _peer reviews, d3 tips&tricks_
