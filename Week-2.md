@@ -45,7 +45,7 @@ To do:
 - [ ] Uitzoeken hoe je hierarchie zoals in circle packing, kan doorvoeren vanuit json into d3 
 - [x] Max een half uurtje besteden aan welke data exact nodig is vanuit de dataset 
 - [x] Max half uurtje besteden aan welke soort queries hiervoor nodig zijn via SPARQL  
-- [ ] Wiki d3 bijhouden/updaten 
+- [x] Wiki d3 bijhouden/updaten 
 - [ ] Wiki SPARQL bijhouden/updaten 
 - [ ] Wiki logboek bijhouden/updaten 
 
