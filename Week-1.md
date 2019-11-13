@@ -22,13 +22,13 @@ Hierna nam ik eens een kijkje in de NMVW-database om te kijken naar onderwerpen 
 
 Ik had inmiddels al wat vage ideeën over wat voor visualisatie hierover wilde maken. Ik stootte bij het schetsen wel al gelijk op het eerste probleem; ik kan voor geen ene meter tekenen. Om dan een beetje logisch te uiten wat je voor je ziet, is dan best lastig.
 
-Ik kan nu gelukkig zeggen dat één van de visualisaties die ik probeerde te tekenen, 'Circle Packing' heet. Onderstaande zijn mijn schetsen (of zoals ik ze noem: 'pogingen tot uiten':
+Ik kan nu gelukkig zeggen dat één van de visualisaties die ik probeerde te tekenen, 'Circle Packing' heet. Onderstaande zijn mijn schetsen (of zoals ik ze noem: 'pogingen tot uiten'):
 [schetsen]
 Zoals je ziet is dit niet bepaald helder en kwam het ook niet overeen met wat ik in gedachte had. _Thank god for the internet though_, want ik kwam dinsdag op een voorbeeld van ik al die tijd voor me zag.
 
-- Iets met schetsen
-- Iets met concrete inspiratie --> bronnen
-- Iets over Laurens' les over data cleaning
+* + Iets over m'n schetsen nog toevoegen
+* + Iets over m'n concrete inspiratie nog toevoegen --> bronnen
+* + Iets over Laurens' les over data cleaning nog toevoegen
 
 ## Dinsdag 5 november
 _collecting and cleaning data_ 
@@ -40,7 +40,7 @@ Rik vroeg zich af of deze dataviz ook makkelijk omgezet zou kunnen worden naar e
 Na de feedback van Cindy vond ik een datavisualisatievoorbeeld die het meeste overeenkwam met hoe ik dit project voor mij zag; met dit voorbeeld heb ik dan ook nog even extra feedback van Rik op mijn concept kunnen vragen:
 ![circle packing datavizualisation example](https://github.com/deannabosschert/functional-programming/blob/master/img/example_circle_packing.png)
 
-- Iets over Danny's wikipedia-lezen
+* + Iets over Danny's wikipedia-lezen
 
 Helaas moest ik tijdens deze laatste presentatie door Laurens, al vertrekken ivm dat ik voor neurologisch onderzoek 's avonds+'s nachts in het ziekenhuis moest zijn.
 
@@ -54,18 +54,20 @@ Ik heb nog een paar keer geprobeerd een tutorial te kijken over ofwel SPARQL, of
 ## Donderdag 7 november
 Deze dag ben ik niet aanwezig geweest op locatie ivm dat donderdag mijn vaste dag is voor de 'vaste' doktersbezoeken en dit zou betekenen dat de reistijd tussendoor te lang is om genoeg tijd nog efficiënt te besteden in Leiden. 
 
-Ik ben wat betreft studie vooral bezig geweest met het opzetten van deze Wiki (leek mij wel het meest waardevolle om mee aan te komen bij het feedbackgesprek) en [...].
+Ik ben wat betreft studie vooral bezig geweest met het opzetten van deze Wiki (leek mij wel het meest waardevolle om mee aan te komen bij het feedbackgesprek) en het beginnen aan een Codecademy-tutorial over D3.
 
 Nieuw feitje van de dag; 21 uur geslapen hebben over een tijdspanne van 38 uur is niet erg handig of fijn als je een deadline hebt.
 
 ## Vrijdag 8 november
 _checkups_ 
-Wiki verder ingevuld en aan de data cleaning assignment begonnen.
+
+Wiki verder ingevuld en opgeschoond en aan de data cleaning assignment begonnen. 
 
 ## Zaterdag 9 november
+'s Morgens vol goede moed achter m'n laptop gegaan, om er vervolgens achter te komen dat de wifi het niet deed. rip.
 
 ## Zondag 10 november
-
+Codecademy-tuturial voortgezet.
 
 
 
