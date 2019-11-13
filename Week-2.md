@@ -19,60 +19,8 @@ Hierna heb ik aan mijn wiki gewerkt; custom sidebar aangemaakt, nieuwe indeling 
 ## Dinsdag 12 november
 _peer reviews, d3 tips&tricks_
 
-Vandaag kregen we eerst een college van Danny over d3; tips&tricks
-#### Design
-Er zijn een aantal standaardregels om te volgen wanneer het aankomt op datavis-design.
-Bijv; Y-axis must begin at zero. 
-Daarnaast zijn er verschillende manieren om onderscheid te maken tussen de data;
-![visual variables chart](https://github.com/deannabosschert/functional-programming/blob/master/img/visual_variables_chart.png)
-
-#### Patterns
-_Transforming VS Cleansing_ 
-
-* Data cleansing: 
-detecting and correcting (or removing) corrupt or inaccurate records from a record set
-higher order functions (map etc.)
-_--> JavaScript_
-
-* Data transforming: 
-converting data from one format or structure into another format or structure
-(csv ⇥ json)
-_--> D3.js_
-
-_Functional VS Global_
-* Let the data and dynamic values of D3 determine the global values. This will eliminate most of the setup() constants from your code.
-
-_Style in D3_
-* Just do it in CSS as much as possible.
-
-_Loading_
-* It's possible to only load the d3 modules you're actually using, to lower loading time.
-
- _Margin Convention_
-* Define width and height as the inner dimensions of the chart area.
-
-_SVG Origin_
-* Origin point as the bottom-left corner, but that’s just not how SVG does it. Fix it like this:
-
-`.attr("y", function(d) {
-	return h - d;  //Height minus data value
-})
-`
-
-_Nice()_
-* Show the first- and last scale numbers on the axis:
-`
-linearScale.nice();
-`
-
-_Scale types_
-D3 has around 12 different scale types (scaleLinear, scalePow, scaleQuantise, scaleOrdinal etc.) and broadly speaking they can be classified into 3 groups: scales with continuous input and continuous output, scales with continuous input and discrete output and scales with discrete input and discrete output.
-
-
-#### Formatting
-- You can parse string timestamps to dates 
-- You can adjust the tick format 
-- Geojson; for encoding geographic data structures
+Vandaag kregen we eerst een college van Danny over d3; tips&tricks.
+De aantekeningen bij dit college zijn [hier](https://github.com/deannabosschert/functional-programming/wiki/D3.js) te vinden.
 
 
 To do:
