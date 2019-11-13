@@ -52,21 +52,26 @@ Deze dag ben ik helaas ook afwezig geweest ivm verder onderzoek waarvoor ik de g
 Ik heb nog een paar keer geprobeerd een tutorial te kijken over ofwel SPARQL, ofwel D3.js maar saaie tutorials zijn voor mij net lullaby's dus ik ben bij de '10-minute introduction to SPARQL' tot nu toe nog nooit langs de 7.5 minuut gekomen (heb 't zeker 10 keer geprobeerd) en de filmpjes over D3 bewaar ik inmiddels ook maar even tot een moment waarop ik geen energie om te denken/typen heb. 
 
 ## Donderdag 7 november
+_lab_
 Deze dag ben ik niet aanwezig geweest op locatie ivm dat donderdag mijn vaste dag is voor de 'vaste' doktersbezoeken en dit zou betekenen dat de reistijd tussendoor te lang is om genoeg tijd nog efficiënt te besteden in Leiden. 
 
 Ik ben wat betreft studie vooral bezig geweest met het opzetten van deze Wiki (leek mij wel het meest waardevolle om mee aan te komen bij het feedbackgesprek) en het beginnen aan een Codecademy-tutorial over D3.
 
 Nieuw feitje van de dag; 21 uur geslapen hebben over een tijdspanne van 38 uur is niet erg handig of fijn als je een deadline hebt.
 
-## Vrijdag 8 november
+## Vrijdag 8 november 
 _checkups_ 
 
 Wiki verder ingevuld en opgeschoond en aan de data cleaning assignment begonnen. 
 
-## Zaterdag 9 november
+## Zaterdag 9 november 
+_in duitsland_ 
+
 's Morgens vol goede moed achter m'n laptop gegaan, om er vervolgens achter te komen dat de wifi het niet deed. rip.
 
-## Zondag 10 november
+## Zondag 10 november 
+_in duitsland_
+
 Codecademy-tuturial voortgezet.
 
 
