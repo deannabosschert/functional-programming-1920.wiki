@@ -7,7 +7,32 @@ veel gekeken naar resources
  nieuwe termen toegevoegd
 
 uiteindelijk via 'narrower' ipv 'broader' gekeken en getest; al meer results
-alleen de error dat 'wapens en munitie' ontbrak; die als main parent met de hand toegevoegd
+alleen de error dat 'wapens en munitie' ontbrak; die als main parent met de hand toegevoegd`
 --> alles lijkt nu te kloppen qua hiërarchie
 
+
+```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?catNTLabel ?catLabel
+WHERE {
+  # geef de categorieën onder wapens en munitie
+  <https://hdl.handle.net/20.500.11840/termmaster12435> skos:narrower* ?cat .
+  ?cat skos:prefLabel ?catLabel .
+  
+  # geef de term (de "broader term") die daar boven staat in de thesaurus
+  ?cat skos:narrower ?catNT .
+  ?catNT skos:prefLabel ?catNTLabel .
+  
+  
+} GROUP BY ?catNTLabel ?catLabel
+```
+
 nu nog count toevoegen op aantal items binnen alle categorie --> tijdens testen ook achtergekomen dat de originele count uit ivo's query niet klopte; vgm telde die t aantal subcategories op ipv aantal [fysieke] items/objecten per categorie
+
+
