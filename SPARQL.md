@@ -35,4 +35,53 @@ WHERE {
 
 nu nog count toevoegen op aantal items binnen alle categorie --> tijdens testen ook achtergekomen dat de originele count uit ivo's query niet klopte; vgm telde die t aantal subcategories op ipv aantal [fysieke] items/objecten per categorie
 
+```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?catNTLabel ?catLabel (COUNT(?cho) AS ?choCount) 
+WHERE {
+  # geef de categorieën onder wapens en munitie
+  <https://hdl.handle.net/20.500.11840/termmaster12435> skos:narrower* ?cat .
+  ?cat skos:prefLabel ?catLabel .
+  
+  # geef de term (de "broader term") die daar boven staat in de thesaurus
+  ?cat skos:narrower ?catNT .
+  ?catNT skos:prefLabel ?catNTLabel .
+  
+  # geef objecten bij de categorie
+  ?cho edm:object ?cat .
+  
+} GROUP BY ?catNTLabel ?catLabel  
+```
+
+--> lijkt niet te kloppen met wat er in de collectie wordt weergeven
+
+eerst maar eens de nt/bt logischer weergeven:
+
+```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?catLabel ?catLabelOfParent
+WHERE {
+  # geef de categorieën onder wapens en munitie
+  <https://hdl.handle.net/20.500.11840/termmaster12435> skos:narrower* ?cat .
+  ?cat skos:prefLabel ?catLabelOfParent .
+  
+  # geef de term (de "broader term") die daar boven staat in de thesaurus
+  ?cat skos:narrower ?catL .
+  ?catL skos:prefLabel ?catLabel .
+  
+  
+} GROUP BY ?catLabel ?catLabelOfParent  
+```
 
