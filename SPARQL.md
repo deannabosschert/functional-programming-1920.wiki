@@ -138,3 +138,138 @@ WHERE {
 } GROUP BY ?catLabelOfParent ?catLabel ?totaleObjectenMetDitLabel 
 ORDER BY ASC(?catLabelOfParent)
 ```
+
+
+
+--> wordt iedere categorie die zelf geen items heeft die de subcategories niet bevat, geskipt?
+
+```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?catLabel ?catLabelOfParent (COUNT(?cho) AS ?totaleObjectenMetCatLabel) 
+WHERE {
+  # er wordt van boven naar beneden gewerkt in de hiërarchie
+  # geef de categorieën onder wapens en munitie; dit zijn alle parentlabels
+  <https://hdl.handle.net/20.500.11840/termmaster12435> skos:narrower* ?cat .
+  ?cat skos:prefLabel ?catLabelOfParent .
+  
+  # geef de term (de "narrower term") die daaronder staat in de thesaurus; dit is je 'hoofdterm' nu
+  ?cat skos:narrower ?catL .
+  ?catL skos:prefLabel ?catLabel .
+  
+  # geef het aantal daadwerkelijke [fysieke] objecten met dit label
+  OPTIONAL { ?cho edm:object ?catL .}
+  
+ 
+  
+} GROUP BY ?catLabelOfParent ?catLabel ?totaleObjectenMetDitLabel 
+ORDER BY ASC(?catLabelOfParent)
+```
+  ^nu worden wel alle labels+parents weergeven
+De aantallen van de uiterste children worden wel goed weergeven, maar niet erboven.
+
+
+```
+
+SELECT ?catLabel ?catLabelOfParent (COUNT(?cho) AS ?totaleObjectenMetCatLabel) 
+WHERE {
+  # er wordt van boven naar beneden gewerkt in de hiërarchie 
+  # geef de categorieën onder wapens en munitie; dit zijn alle parentlabels
+  <https://hdl.handle.net/20.500.11840/termmaster12435> skos:narrower* ?cat .
+  ?cat skos:prefLabel ?catLabelOfParent .
+  
+  # geef de term (de "narrower term") die daaronder staat in de thesaurus; dit is je 'hoofdterm' nu
+  ?cat skos:narrower ?catL .
+  ?catL skos:prefLabel ?catLabel .
+  
+  # geef het aantal daadwerkelijke [fysieke] objecten met dit label
+  OPTIONAL { ?cho edm:object ?catL .}
+  
+ 
+  
+} GROUP BY ?catLabelOfParent ?catLabel ?totaleObjectenMetDitLabel 
+ORDER BY ASC(?catLabelOfParent)
+```
+
+Overigens, ook vast de query gemaakt voor de hoofdcategorie (uiterste bubbel);
+
+
+
+------
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?catLabel ?catLabelOfParent (COUNT(?alleObjecten) AS ?totaleObjectenMetCatLabel) 
+WHERE {
+  # er wordt van boven naar beneden gewerkt in de hiërarchie 
+  # geef de categorieën onder wapens en munitie; dit zijn alle parentlabels
+  <https://hdl.handle.net/20.500.11840/termmaster12435> skos:narrower* ?cat .
+  ?cat skos:prefLabel ?catLabelOfParent .
+  
+  # geef de term (de "narrower term") die daaronder staat in de thesaurus; dit is je 'hoofdterm' nu
+  ?cat skos:narrower ?catL .
+  ?catL skos:prefLabel ?catLabel .
+  
+  # geef het aantal daadwerkelijke [fysieke] objecten met dit label
+  OPTIONAL { # ?catLabel edm:object* ?alleObjecten .
+    		  
+  	}
+  
+ 
+  
+} GROUP BY ?catLabelOfParent ?catLabel ?totaleObjectenMetDitLabel 
+ORDER BY ASC(?catLabelOfParent)
+
+
+
+
+```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?catLabel ?catLabelOfParent ?totaleObjectenMetCatLabel 
+WHERE {
+  # er wordt van boven naar beneden gewerkt in de hiërarchie 
+  # geef de categorieën onder wapens en munitie; dit zijn alle parentlabels
+  <https://hdl.handle.net/20.500.11840/termmaster12435> skos:narrower* ?cat .
+  ?cat skos:prefLabel ?catLabelOfParent .
+  
+  # geef de term (de "narrower term") die daaronder staat in de thesaurus; dit is je 'hoofdterm' nu
+  ?cat skos:narrower ?catL .
+  ?catL skos:prefLabel ?catLabel .
+  
+  # geef het aantal daadwerkelijke [fysieke] objecten met dit label
+  OPTIONAL { 	
+    		SELECT (COUNT(?objecten) AS ?totaleObjectenMetCatLabel)
+    		   WHERE {
+ 				## alle objecten zitten nu in ?objecten
+    				 ?cho 	edm:object ?objecten .
+             		 ?objecten skos:prefLabel ?objectLabel .
+    				 FILTER (CONTAINS (?objectLabel, ?catLabel))	
+  				}
+  }
+}
+GROUP BY ?catLabelOfParent ?catLabel ?totaleObjectenMetCatLabel
+ORDER BY ASC(?catLabelOfParent)
+
+```
