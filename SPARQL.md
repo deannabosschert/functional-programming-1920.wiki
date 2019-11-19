@@ -77,7 +77,7 @@ WHERE {
   <https://hdl.handle.net/20.500.11840/termmaster12435> skos:narrower* ?cat .
   ?cat skos:prefLabel ?catLabelOfParent .
   
-  # geef de term (de "broader term") die daar boven staat in de thesaurus
+  # geef de term (de "narrower term") die daar boven staat in de thesaurus
   ?cat skos:narrower ?catL .
   ?catL skos:prefLabel ?catLabel .
   
@@ -85,3 +85,56 @@ WHERE {
 } GROUP BY ?catLabel ?catLabelOfParent  
 ```
 
+extra comments erbij gezet, gegroepeerd op de naam van de parentID
+```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?catLabel ?catLabelOfParent
+WHERE {
+  # er wordt van boven naar beneden gewerkt in de hiërarchie
+  # geef de categorieën onder wapens en munitie; dit zijn alle parentlabels
+  <https://hdl.handle.net/20.500.11840/termmaster12435> skos:narrower* ?cat .
+  ?cat skos:prefLabel ?catLabelOfParent .
+  
+  # geef de term (de "narrower term") die daaronder staat in de thesaurus; dit is je 'hoofdterm' nu
+  ?cat skos:narrower ?catL .
+  ?catL skos:prefLabel ?catLabel .
+ 
+} GROUP BY ?catLabelOfParent ?catLabel
+ORDER BY ASC(?catLabelOfParent)
+```
+
+
+weer een poging om te counten:
+```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?catLabel ?catLabelOfParent (COUNT(?cho) AS ?totaleObjectenMetCatLabel) 
+WHERE {
+  # er wordt van boven naar beneden gewerkt in de hiërarchie
+  # geef de categorieën onder wapens en munitie; dit zijn alle parentlabels
+  <https://hdl.handle.net/20.500.11840/termmaster12435> skos:narrower* ?cat .
+  ?cat skos:prefLabel ?catLabelOfParent .
+  
+  # geef de term (de "narrower term") die daaronder staat in de thesaurus; dit is je 'hoofdterm' nu
+  ?cat skos:narrower ?catL .
+  ?catL skos:prefLabel ?catLabel .
+  
+  # geef het aantal daadwerkelijke [fysieke] objecten met dit label
+  ?cho edm:object ?catL .
+  
+ 
+  
+} GROUP BY ?catLabelOfParent ?catLabel ?totaleObjectenMetDitLabel 
+ORDER BY ASC(?catLabelOfParent)
+```
