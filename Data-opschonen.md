@@ -18,5 +18,48 @@ Evaluates the specified value function for this node and each descendant in post
 - Data van elke column inladen in een aparte array
 - Combinen in één array
 
+--> eerst gekeken naar een package, niet voor gekozen uiteindelijk
+
 - [ ] De size bepalen op basis van diens children 
 - [ ] Check repo van Eyob + Jennifer om te zien hoe zij met de data inladen omgaan
+
+
+# Replaced meuk
+## Inladen vanuit csv file
+`
+  Get the data from our CSV files
+    d3.csv('catLabel_catBTLabel.csv', function(error, CsvData) {
+        if (error) throw error;
+    
+        Data = d3.stratify()(CsvData);
+    
+        console.log(CsvData);
+        drawViz(Data);
+    });
+`
+
+
+`
+
+    CsvData is de array
+    d3.csv("catLabel_catBTLabel.csv").then(function(CsvData) {
+      Data = d3.stratify()(CsvData);
+      console.log(CsvData);
+      console.log(Data);
+      drawViz(Data);
+    });
+
+    d3.csv("aantallen.csv").then(function(CsvData) {
+      Data = d3.stratify()(CsvData);
+      console.log(CsvData);
+      // drawViz(Data);
+    });
+
+merge two csv files
+    Promise.all([
+        d3.csv("catLabel_catBTLabel.csv"),
+        d3.csv("aantallen.csv")
+    ]).then(function(allData) {
+        console.log(d3.merge(allData));
+    });
+`
