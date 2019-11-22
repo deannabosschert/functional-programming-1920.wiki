@@ -8,6 +8,10 @@ Evaluates the specified value function for this node and each descendant in post
 
 
 - [ ] De twee datasets combinen
+--> laad beide in middels een aparte functie
+--> maak van beide een array (d3.stratify)
+--> combine arrays
+
 - [ ] De size bepalen op basis van diens children 
 - [ ] Check repo van Eyob + Jennifer om te zien hoe zij met de data inladen omgaan
  
