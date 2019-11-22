@@ -8,6 +8,7 @@ Mijn concept voor dit project beschreven en uitgewerkt.
 Hierin beschrijf ik per dag wat ik gedaan en geleerd heb en wat ik hiervan vond.
 * [Week 1- procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Week-1)
 * [Week 2 -procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Week-2)
+* [Week 3 -procesverslag](https://github.com/deannabosschert/functional-programming/wiki/Week-3)
 
 ## Documentatie
 * [SPARQL](https://github.com/deannabosschert/functional-programming/wiki/SPARQL)
