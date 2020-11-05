@@ -2,7 +2,7 @@ Met deze datavisualisatie breng ik de objecten die toegewezen zijn aan 'wapens e
 Ik laat zien welke objecten er per categorie aanwezig zijn en hoe ze in relatie tot elkaar staan.
 
 ## Voorbeeld
-![circle packing datavizualisation example](https://github.com/deannabosschert/functional-programming/blob/master/img/example_circle_packing.png)
+![circle packing datavizualisation example](https://github.com/deannabosschert/functional-programming-1920/blob/master/img/example_circle_packing.png)
 
 ## Data
 ### Onderdelen
